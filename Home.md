@@ -358,4 +358,4 @@ Contributing guide: [CONTRIBUTING.md](CONTRIBUTING.md) · Versioning: [VERSIONIN
 
 ---
 
-**Built by** [Nicholas Carter](https://github.com/mrnicholasbcarter-code) — 25 years shipping systems at GM OnStar, Deloitte, BCBS Michigan, Mad Mobile/Stäubli, and now AI orchestration.
+**Built by** [Nicholas Carter](https://github.com/mrnicholasbcarter-code) — 25 years shipping systems at AgileThought, GM, OnStar, Deloitte, BCBS Michigan, Mad Mobile, and now AI orchestration.
